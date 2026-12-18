@@ -1,0 +1,19 @@
+# Local builds and previous editions
+/build/
+/Windows*/
+/archive-*/
+/*.zip
+/screenshots/*
+!/screenshots/Survival-2.1/
+/test/routes.txt
+
+# Local profiles and development notes
+*.db
+*.db-*
+*.class
+/.idea/
+/.vscode/
+*.iml
+*.log
+.env*
+/Сессия.md

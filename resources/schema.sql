@@ -1,0 +1,15 @@
+CREATE TABLE IF NOT EXISTS progress (
+    slot INTEGER PRIMARY KEY CHECK(slot = 1),
+    state BLOB
+);
+
+CREATE TABLE IF NOT EXISTS runs (
+    id INTEGER PRIMARY KEY,
+    score INTEGER NOT NULL,
+    ticks INTEGER NOT NULL,
+    wave INTEGER NOT NULL,
+    gems INTEGER NOT NULL,
+    catches INTEGER NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS by_score ON runs(score DESC,ticks DESC);
