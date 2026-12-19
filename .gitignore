@@ -5,6 +5,11 @@
 /*.zip
 /screenshots/*
 !/screenshots/Survival-2.1/
+!/screenshots/Survival-2.1.1/
+!/screenshots/Survival-2.2/
+!/screenshots/Survival-2.3/
+!/screenshots/Survival-2.3.1/
+!/screenshots/Survival-2.3.2/
 /test/routes.txt
 
 # Local profiles and development notes
