@@ -3,13 +3,10 @@
 /Windows*/
 /archive-*/
 /*.zip
+/resources/textures.zip
+# В репозитории только скриншоты из README последней версии.
+# Новые кадры сюда попадают лишь через git add -f.
 /screenshots/*
-!/screenshots/Survival-2.1/
-!/screenshots/Survival-2.1.1/
-!/screenshots/Survival-2.2/
-!/screenshots/Survival-2.3/
-!/screenshots/Survival-2.3.1/
-!/screenshots/Survival-2.3.2/
 /test/routes.txt
 
 # Local profiles and development notes
